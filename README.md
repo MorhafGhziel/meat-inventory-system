@@ -1,10 +1,10 @@
 # لحوم المعلم, حياكم - Meat Order Management System
 
-A modern, bilingual (Arabic/English) meat products order management application built with Next.js 15, designed specifically for meat shops and butcher stores to create and manage customer orders.
+A modern Arabic meat products order management application built with Next.js 15, designed specifically for meat shops and butcher stores to create and manage customer orders.
 
 ## 🥩 App Overview
 
-**لحوم المعلم, حياكم** (Welcome to Al-Muallam Meats) is a comprehensive digital solution for meat shop owners to create customer orders, manage product selections, and generate professional order summaries. The app features a clean, professional interface with full Arabic RTL support and English translations.
+**لحوم المعلم, حياكم** (Welcome to Al-Muallam Meats) is a comprehensive digital solution for meat shop owners to create customer orders, manage product selections, and generate professional order summaries. The app features a clean, professional interface with full Arabic RTL support.
 
 **App Tagline**: "الكم اللحم والنا العضم" (You take the meet we get the bones)
 
@@ -17,12 +17,12 @@ A modern, bilingual (Arabic/English) meat products order management application 
 - **Quantity Management**: Half-kilo increment controls with +/- buttons
 - **Real-time Calculations**: Automatic price calculations as you select products
 - **Product Categories**: Beef, Lamb, Chicken, and Goat meat products
-- **Bilingual Product Info**: Arabic and English names, descriptions, and pricing
+- **Arabic Product Info**: Complete Arabic names, descriptions, and pricing
 
 ### 📋 Order Management
 
 - **Two-View System**: Product selection view and order summary view
-- **Navigation Tabs**: Easy switching between "إنشاء طلب" (Create Order) and "ملخص الطلب" (Order Summary)
+- **Navigation Tabs**: Easy switching between "إنشاء طلب" and "ملخص الطلب"
 - **Order Summary Table**: Professional table layout with product details, quantities, and totals
 - **Back Navigation**: Easy return to product selection for modifications
 
@@ -160,7 +160,7 @@ The app includes 10 pre-configured meat products:
 
 - **Time Saving**: Quick product selection and order creation process
 - **Professional Output**: High-quality PDF and Excel exports with proper Arabic formatting
-- **Bilingual Support**: Serves both Arabic and English-speaking customers
+- **Arabic-First Design**: Built specifically for Arabic-speaking customers
 - **Mobile Ready**: Responsive design works on all devices and screen sizes
 - **Easy to Use**: Intuitive interface requiring no training
 - **Half-Kilo Precision**: Accurate quantity management for meat products
@@ -172,7 +172,7 @@ The app includes 10 pre-configured meat products:
 - **Accessible**: High contrast text, proper focus states, mobile-friendly touch targets
 - **Intuitive**: Clear visual hierarchy and user-friendly interactions
 - **Consistent**: Uniform styling across all components and views
-- **Arabic-First**: Designed with Arabic RTL layout as the primary consideration
+- **Arabic-Only**: Designed exclusively for Arabic RTL layout and Arabic-speaking users
 
 ## 📄 License
 
